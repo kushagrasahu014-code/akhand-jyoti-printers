@@ -1,0 +1,25 @@
+{
+  "name": "AKHAND JYOTI PRINTERS",
+  "short_name": "Akhand Jyoti",
+  "description": "Wedding cards and printing - Bankhedi, Madhya Pradesh",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffdf9",
+  "theme_color": "#7a1f3d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
